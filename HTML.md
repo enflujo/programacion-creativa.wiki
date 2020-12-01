@@ -1,5 +1,3 @@
-# HTML
-
 Estos ejercicios contienen solamente un archivo: `index.html`. Es el único archivo que es absolutamente indispensable para una página de Internet.
 
 El nombre es **importante** para un servidor. Si creamos una carpeta en un servidor y ponemos el archivo `index.html`, este es el primer archivo que se le envía al usuario.
