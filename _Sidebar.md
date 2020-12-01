@@ -1,2 +1,2 @@
-- [Inicio](/)
-- [HTML](/HTML)
+- [Inicio](/enflujo/programacion-creativa/wiki/)
+- [HTML](/enflujo/programacion-creativa/wiki/HTML)
