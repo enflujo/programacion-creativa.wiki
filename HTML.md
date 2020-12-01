@@ -38,13 +38,13 @@ Con la IP, sabe donde esta el
 servidor y hace nuestra
 petición HTTP.
           |
-          |
+          |       Petición GET
           -------------------------> El servidor lee la petición,
                                      busca lo que pedimos y lo manda
                                      de vuelta. Generalmente lo primero
                                      es el index.html
                                               |
-                                              |
+                             Descarga         |
                      <-------------------------
 El explorador recibe este archivo
 y comienza a renderizar en orden
@@ -57,13 +57,13 @@ pone en la pestaña del explorador.
 - Encuentra el tag <link> de tipo
 "stylesheet" y una url en "href".
           |
-          |
+          |       Petición GET
           -------------------------> Busca ese archivo en el servidor,
                                      en este caso debe estar junto al
                                      index.html ya que lo escribimos
                                      "estilos.css".
                                               |
-                                              |
+                             Descarga         |
                      <-------------------------
 El explorador recibe el archivo
 "estilos.css" y lo lee en orden.
@@ -80,25 +80,25 @@ de <body>....</body>
 - El texto se ve con estilos predeterminados.
 - Encuentra una imagen <img>
             |
-            |
+            |       Petición GET
             -------------------------> Busca la imagen la imagen dentro de
                                        la carpeta "imagenes" ya que el "src"
                                        es: imagenes/una-imagen.jpg
                                               |
-                                              |
+                             Descarga         |
                      <-------------------------
-- El servidor comienza a descargar
+- El explorador comienza a descargar
 la imagen. Las imágenes para web tienen
 una construcción "progresiva" generalmente,
 por eso cuando pesan mucho vamos viendo que
 se ven por partes.
 - Encuentra otro archivo, el <script>
             |
-            |
+            |       Petición GET
             -------------------------> Busca el archivo "programa.js" junto al
                                        index.html y lo manda de vuelta.
                                               |
-                                              |
+                             Descarga         |
                      <-------------------------
 - Carga el archivo de JavaScript (.js) y lo corre
 linea por linea.
